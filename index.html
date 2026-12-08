@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Monthsary ❤️</title>
+<meta name="claude:search" content="A Christmas website for a couple with falling snow, background music and an envelope that opens into a love letter. Night-blue, red and gold. A romantic holiday card.">
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;min-height:100vh;background:#10243f;color:#fdf6e9;font:17px/1.7 Lora,Georgia,serif;text-align:center}
+main{max-width:30rem;margin:auto;padding:2rem 1.25rem}
+h1{font:700 3rem/1.1 'Mountains of Christmas',cursive;color:#f3c969;margin:.5rem 0}
+button{font:inherit;cursor:pointer;border:1px solid #f3c969;border-radius:2rem;padding:.5rem 1.4rem;background:none;color:#fdf6e9}
+#env{display:block;margin:2rem auto;width:100%;max-width:20rem;height:12rem;border:0;border-radius:.5rem;background:linear-gradient(155deg,transparent 49.5%,#8f1d2c 50%) right/50% 60% no-repeat,linear-gradient(205deg,transparent 49.5%,#8f1d2c 50%) left/50% 60% no-repeat,#b3283a;position:relative}
+#env span{position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);font-size:3rem}
+#letter{background:#fdf6e9;color:#3a2420;text-align:left;padding:1.5rem;border-radius:.5rem;margin:2rem 0;animation:up .8s ease}
+[hidden]{display:none!important}
+#lock{min-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem}
+#pin{font:1.5rem Lora,serif;letter-spacing:.4em;text-align:center;width:11rem;padding:.4rem;border-radius:.5rem;border:2px solid #f3c969}
+section{margin:2.5rem 0}
+h2{font:700 1.8rem/1.2 'Mountains of Christmas',cursive;color:#f3c969}
+#music{position:sticky;top:calc(env(safe-area-inset-top,0px) + .75rem);z-index:5;background:#b3283a}
+@keyframes up{from{opacity:0;transform:translateY(2rem)}}
+.f{position:fixed;top:-2rem;pointer-events:none;animation:fall linear infinite;opacity:.7}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.f{display:none}}
+#lock{transition:opacity .8s,transform .8s}
+#lock.out{opacity:0;transform:scale(1.1)}
+main.in>*:not(#music):not(audio){animation:up 1s ease both}
+main.in>:nth-child(n+5){animation-delay:.3s!important}
+main.in>:nth-child(n+7){animation-delay:.6s!important}
+</style></head><body>
+<form id="lock">
+<div style="font-size:3rem">🔒</div>
+<label for="pin">Enter our 6-digit passcode</label>
+<input id="pin" type="password" inputmode="numeric" maxlength="6" autocomplete="off">
+<button>Unlock</button>
+<p id="err" role="alert"></p>
+</form>
+<main hidden>
+<button id="music">Play music</button>
+<!-- Put your song in the same folder and name it song.mp3 -->
+<audio id="song" src="song.mp3" loop preload="auto"></audio>
+<div style="font-size:4rem">🎄</div>
+<h1>Happy Monthsary, Lablab ko.</h1>
+<p>I have a letter for you. Tap the envelope.</p>
+<button id="env" aria-label="Open the letter"><span>❤️</span></button>
+<article id="letter" hidden>
+<p>Sometimes, people don’t understand why I love you this much. They might think I’m foolish kasi masyado akong seryoso, or that I deserve something better, at pilit sinasabi na i should choose a different path. Kasi ika nga nila ano ang nakikita ko sayo.</p>
+<p>But what they don’t see is what I see in you. Hindi nila alam kung gaano mo napapagaan yung araw ko, kahit simpleng message mo lang. They don’t know how easily you can make me smile, kahit minsan hindi mo naman sinasadya. Hindi nila alam kung gaano kalaking bagay sa akin yung presence mo, even in the simplest ways.</p>
+<p>They might tell me to focus on myself, or to find someone else. But what they don’t understand is that I’m not choosing you just because I’m afraid of letting go. I’m choosing you because what I feel for you is genuine. Because whenever I imagine the kind of future I want, ikaw yung nakikita ko.</p>
+<p>Alam kong hindi madali yung situation natin. I know there are things we still need to figure out, and I understand na hindi lahat pwedeng madaliin.</p>
+<p>I don’t need everyone to understand why I choose you. Hindi naman nila kailangang makita yung nakikita ko sa’yo or maramdaman yung nararamdaman ko. What matters to me is that you know how sincere I am about you. You became someone I never expected to mean this much to me.</p>
+<p>I can’t promise that everything will always be easy, but I can tell you that I genuinely want to be part of your life. I want to support you, celebrate your little victories, comfort you on difficult days, and see you become the happiest version of yourself.</p>
+<p>I don’t know exactly how everything will unfold lablab ko, but I know that what I feel for you isn’t something I take lightly.</p>
+<p>They may not understand why I see you the way I do, but I hope someday, kahit saglit lang, you get to see yourself through my eyes. Maybe then, you’ll understand why, despite everything, ikaw pa rin lablab ko. ❤️</p>
+<p>Happy monthsary langga. I love you so much langga, always.</p>
+</article>
+<section>
+<h2>Counting down to Christmas</h2>
+<p id="count"></p>
+</section>
+<section>
+<h2>My Christmas wishlist for us</h2>
+<p>✨ A future filled with love, laughter, and peace.</p>
+<p>🙏 Good health and blessings</p>
+<p>🎄 To spend Christmas together.</p>
+<p>🌟 To see all your dreams come true.</p>
+<p>🥂 To celebrate more milestones together.</p>
+</section>
+<section>
+<h2>One last promise</h2>
+<p>Near or far, I’ll keep choosing you, this Christmas and the ones after.</p>
+</section>
+</main>
+<script>
+for(let i=0;i<30;i++){const s=document.createElement('span');s.className='f';s.textContent='❄';s.style.cssText=`left:${Math.random()*97}%;font-size:${8+Math.random()*14}px;animation-duration:${7+Math.random()*9}s;animation-delay:-${Math.random()*12}s`;document.body.append(s)}
+const now=new Date(),xmas=new Date(now.getFullYear(),11,25),days=Math.ceil((xmas-now)/864e5);
+document.getElementById('count').textContent=days>1?days+' days to go':days===1?'1 day to go':'Merry Christmas! 🎄';
+const btn=document.getElementById('music'),song=document.getElementById('song');
+function play(){song.play().catch(()=>{btn.textContent='Song not found: add song.mp3'})}
+song.onplay=()=>btn.textContent='Pause music';
+song.onpause=()=>btn.textContent='Play music';
+btn.onclick=()=>song.paused?play():song.pause();
+document.getElementById('env').onclick=e=>{e.currentTarget.hidden=true;document.getElementById('letter').hidden=false;play()};
+// Change the 6-digit passcode here
+const PASSCODE='041725';
+document.getElementById('lock').onsubmit=e=>{e.preventDefault();const p=document.getElementById('pin');
+if(p.value===PASSCODE){fadeIn();const f=e.target;p.blur();f.classList.add('out');
+setTimeout(()=>{f.hidden=true;const m=document.querySelector('main');m.hidden=false;m.classList.add('in');scrollTo(0,0)},800)}
+else{document.getElementById('err').textContent='Wrong passcode, try again.';p.value=''}};
+function fadeIn(){if(!song.paused)return;song.volume=0;play();let v=0;const t=setInterval(()=>{v=Math.min(1,v+.04);song.volume=v;if(v===1)clearInterval(t)},120)}
+// Try to play on open; if the browser blocks it, start on her first tap
+song.play().catch(()=>addEventListener('pointerdown',e=>{if(!e.target.closest('#music'))fadeIn()},{once:true}));
+</script>
+</body></html>
